@@ -1,0 +1,19 @@
+{
+    "name": "yendalifaz/modulo10",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Yendalifaz\\Modulo10\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Yendali Viridiana Fajardo Zavala",
+            "email": "yendi1621@gmail.com"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+        "psy/psysh": "^0.12.24"
+    }
+}
