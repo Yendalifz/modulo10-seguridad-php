@@ -10,6 +10,7 @@ $parametros = [
     'session.cookie_domain',
     'session.cookie_partitioned',
     'session.cookie_path',
+    'session.gc_maxlifetime',
 ];
 ?>
 <!DOCTYPE html>
